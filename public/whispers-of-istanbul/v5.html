@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Whispers of Istanbul — Shatter (V5)</title>
+  <meta name="description" content="Handmade Turkish mosaic lamps and ceramics. Concept V5 — Shatter.">
+  <link rel="icon" href="https://whispersofistanbul.com/wp-content/uploads/2025/10/cropped-Untitled-design-17.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/v5.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+<header class="sh-head">
+  <a href="#top" aria-label="Whispers of Istanbul — home"><img src="https://whispersofistanbul.com/wp-content/uploads/2025/08/Logo-2-e1755254425562.png" alt="Whispers of Istanbul"></a>
+  <nav aria-label="Primary"><a href="#collections">Collections</a><a href="#size">Size finder</a><a href="#lookbook">Lookbook</a></nav>
+  <button class="sh-cart" data-cart-btn aria-label="Cart"><span data-cart-count>0</span></button>
+</header>
+
+<main>
+  <!-- ============ HERO: glass shards orbit a real lamp, then shatter toward you ============ -->
+  <section class="shat" id="top">
+    <div class="shat__stage">
+      <h1 class="shat__title" data-weight>
+        <span class="row">Handmade</span>
+        <span class="row row--b">light</span>
+      </h1>
+      <canvas id="shat-canvas" aria-label="Glass shards orbiting a mosaic lamp"></canvas>
+      <div class="shat__side shat__side--l">
+        <p>Hundreds of hand-cut pieces of glass, set one by one by hand in Türkiye. No two lamps are ever the same.</p>
+      </div>
+      <div class="shat__side shat__side--r">
+        <p class="shat__price"><span>Tower Lamp, Gold</span><b>$114.99</b></p>
+        <button class="sh-btn" data-hero-add>Add to cart</button>
+      </div>
+      <p class="shat__scroll">Scroll to shatter</p>
+    </div>
+  </section>
+
+  <!-- ============ COLLECTIONS: arch-wipe slideshow (Shopify: collection list) ============ -->
+  <section class="slides" id="collections">
+    <div class="slides__stage">
+      <div class="slides__copy">
+        <p class="sh-label"><span data-slide-n>01</span> / 05 — Collections</p>
+        <div class="slides__titles" data-titles>
+          <h2 class="slides__t is-on">Chandeliers</h2>
+          <h2 class="slides__t">Table lamps</h2>
+          <h2 class="slides__t">Floor lamps</h2>
+          <h2 class="slides__t">Pendants</h2>
+          <h2 class="slides__t">Ceramics</h2>
+        </div>
+        <p class="slides__desc" data-desc>From 3 to 17 globes, in spirals, clusters and classic tiers.</p>
+        <a href="#" class="sh-btn sh-btn--line">Explore the collection</a>
+      </div>
+      <div class="slides__frames" data-frames>
+        <figure><img src="https://whispersofistanbul.com/wp-content/uploads/2022/07/7-webtop-02.jpg" alt="Seven globe chandelier"></figure>
+        <figure><img src="https://whispersofistanbul.com/wp-content/uploads/2026/03/half-moon-2.jpeg" alt="Half moon table lamp"></figure>
+        <figure><img src="https://whispersofistanbul.com/wp-content/uploads/2021/03/9-globe-floor-6-01.jpg" alt="Nine globe floor lamp"></figure>
+        <figure><img src="https://whispersofistanbul.com/wp-content/uploads/2022/07/BAR-LIGHT-04.jpg" alt="Bar pendant light"></figure>
+        <figure><img src="https://whispersofistanbul.com/wp-content/uploads/2022/07/0L1A1303JPEG-clear-scaled.jpg" alt="Hand-painted ceramic plate"></figure>
+      </div>
+      <div class="slides__bar"><span data-slide-bar></span></div>
+    </div>
+  </section>
+
+  <!-- ============ SIZE FINDER: real tower lamp sizes + prices (Shopify: product variants) ============ -->
+  <section class="size" id="size">
+    <div class="size__grid">
+      <div class="size__stage" data-size-stage>
+        <div class="size__wall"></div>
+        <img class="size__lamp" data-size-lamp src="assets/lamps/tl3-or.webp" alt="Tower lamp shown at the selected size">
+        <svg class="size__mug" viewBox="0 0 60 70" aria-hidden="true"><path d="M8 10h36v40a12 12 0 0 1-12 12H20A12 12 0 0 1 8 50zM44 20h6a8 8 0 0 1 0 16h-6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M18 2c0 4 4 4 4 8M28 2c0 4 4 4 4 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span class="size__mug-label">A coffee mug, for scale</span>
+        <div class="size__table"></div>
+      </div>
+      <div class="size__panel">
+        <p class="sh-label">Size finder · Tower lamps</p>
+        <h2 class="sh-h2">Find <em>your</em> size.</h2>
+        <div class="size__btns" role="radiogroup" aria-label="Globe size" data-size-btns></div>
+        <input class="size__range" type="range" min="0" max="3" step="1" value="0" aria-label="Globe size" data-size-range>
+        <div class="size__out">
+          <p class="size__big"><b data-size-in>10″</b> globe</p>
+          <p class="size__use" data-size-use>Bedside tables and reading corners</p>
+          <p class="size__price" data-size-price>$99.99</p>
+        </div>
+        <div class="size__actions"><button class="sh-btn" data-size-add>Add to cart</button><a class="sh-btn sh-btn--line" data-size-link href="#" target="_blank" rel="noopener">View product ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOOKBOOK: photos burst from the cursor trail ============ -->
+  <section class="look" id="lookbook" data-look>
+    <div class="look__copy">
+      <p class="sh-label">Lookbook</p>
+      <h2 class="look__t">Move through<br><em>the boutique</em></h2>
+      <p class="look__hint">Move your cursor ✦</p>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS: floating cards ============ -->
+  <section class="loved">
+    <h2 class="loved__t">Loved in <em>Whitby</em></h2>
+    <blockquote class="fl" data-speed="0.25" style="--x:6%;--y:12%"><p>“The lamps are stunning beyond words.”</p><cite>Devorah F.</cite></blockquote>
+    <blockquote class="fl" data-speed="-0.2" style="--x:62%;--y:6%"><p>“Amazing customer service. One of a kind lights.”</p><cite>Erin M.</cite></blockquote>
+    <blockquote class="fl" data-speed="0.4" style="--x:70%;--y:62%"><p>“I had to talk myself out of buying something in every colour.”</p><cite>La Patissiere</cite></blockquote>
+    <blockquote class="fl" data-speed="-0.35" style="--x:10%;--y:66%"><p>“Breathtaking display of hand painted bowls.”</p><cite>Beth C.</cite></blockquote>
+  </section>
+
+  <!-- ============ FOOTER: magnetic CTA ============ -->
+  <footer class="sh-foot">
+    <a class="orb" href="https://maps.app.goo.gl/1Y8eYmRXyTNjX2p2A" target="_blank" rel="noopener" data-magnet><span>Visit the<br>boutique ↗</span></a>
+    <div class="sh-foot__info">
+      <p>137 Brock St S<br>Whitby, ON L1N 4J9</p>
+      <p><a href="#">Chandeliers</a> · <a href="#">Table lamps</a> · <a href="#">Ceramics</a> · <a href="#">Workshops</a></p>
+      <p>© <span data-year></span> Whispers of Istanbul</p>
+    </div>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/mosaic.js"></script>
+<script src="js/v5.js"></script>
+</body>
+</html>

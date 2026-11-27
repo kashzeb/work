@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Whispers of Istanbul — Night Bazaar (V4)</title>
+  <meta name="description" content="Handmade Turkish mosaic lamps and ceramics. Concept V4 — Night Bazaar.">
+  <link rel="icon" href="https://whispersofistanbul.com/wp-content/uploads/2025/10/cropped-Untitled-design-17.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/v4.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+<header class="nb-head">
+  <a href="#top" class="nb-head__logo" aria-label="Whispers of Istanbul — home"><img src="https://whispersofistanbul.com/wp-content/uploads/2025/08/Logo-2-e1755254425562.png" alt="Whispers of Istanbul"></a>
+  <nav class="nb-head__nav" aria-label="Primary">
+    <a href="#deck">Bestsellers</a><a href="#paint">Custom</a><a href="#workshop">Workshop</a>
+  </nav>
+  <button class="nb-head__cart" data-cart-btn aria-label="Cart">Cart <span data-cart-count>0</span></button>
+</header>
+
+<main>
+  <!-- ============ HERO: fly through a lantern festival of real lamps (Shopify: custom section + product list) ============ -->
+  <section class="fly" id="top">
+    <div class="fly__stage">
+      <canvas id="fly-canvas" aria-label="A field of glowing mosaic lamps"></canvas>
+
+      <div class="fly__intro" data-fly-intro>
+        <p class="fly__kicker"><span></span>Handmade in Türkiye · Whitby, ON</p>
+        <h1 class="fly__title">
+          <span class="ln"><span>Follow</span></span>
+          <span class="ln"><span class="grad">the light.</span></span>
+        </h1>
+        <p class="fly__cue"><i></i>Scroll to fly through the bazaar</p>
+      </div>
+
+      <!-- product stops along the flight -->
+      <div class="stop" data-stop="0"></div>
+      <div class="stop" data-stop="1"></div>
+      <div class="stop" data-stop="2"></div>
+      <div class="stop" data-stop="3"></div>
+
+      <div class="fly__end" data-fly-end>
+        <h2>You’ve <span class="grad">arrived.</span></h2>
+        <p>Every lamp you flew past is handmade, and waiting in our Whitby boutique.</p>
+        <a href="#deck" class="nb-btn">Shop bestsellers</a>
+      </div>
+
+      <div class="fly__hud" aria-hidden="true">
+        <span data-hud-km>00.0</span><small>metres into the bazaar</small>
+        <div class="fly__speed"><span data-hud-speed></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DECK: bestseller cards fly off one by one (Shopify: featured collection) ============ -->
+  <section class="deck" id="deck">
+    <div class="deck__stage">
+      <div class="deck__copy">
+        <p class="nb-label">Bestsellers</p>
+        <h2 class="nb-h2">Deal me <span class="grad">a lamp.</span></h2>
+        <p class="deck__count"><b data-deck-i>01</b> / <span data-deck-n>06</span></p>
+        <p class="deck__hint">Keep scrolling to deal the next one</p>
+      </div>
+      <div class="deck__cards" data-deck></div>
+    </div>
+  </section>
+
+  <!-- ============ NUMBERS ============ -->
+  <section class="nums">
+    <div class="nums__track" aria-hidden="true"><span>Handmade ✺ Hand-cut glass ✺ Hand-painted ✺ Handmade ✺ Hand-cut glass ✺ Hand-painted ✺</span></div>
+    <div class="nums__grid">
+      <div><b data-count="2009">0</b><span>Bringing Istanbul to Whitby since</span></div>
+      <div><b data-count="300" data-suffix="+">0</b><span>Handmade pieces in the online shop</span></div>
+      <div><b data-count="17">0</b><span>Globes on our biggest chandelier</span></div>
+      <div><b data-count="1">0</b><span>Boutique full of light on Brock St S</span></div>
+    </div>
+  </section>
+
+  <!-- ============ PAINT WITH LIGHT: interactive mosaic wall (Shopify: custom section → custom order form) ============ -->
+  <section class="paint" id="paint">
+    <canvas id="paint-canvas" aria-label="Interactive mosaic wall — move to light the tiles"></canvas>
+    <div class="paint__copy">
+      <p class="nb-label">Custom colours</p>
+      <h2 class="nb-h2">Paint with <span class="grad">light.</span></h2>
+      <p>Move across the wall to light it up. Click to change palette. Any lamp we sell can be made in the colours you choose.</p>
+      <div class="paint__pals" data-pals></div>
+      <a href="#" class="nb-btn">Start a custom order</a>
+    </div>
+  </section>
+
+  <!-- ============ WORKSHOP: spinning badge ============ -->
+  <section class="ws4" id="workshop">
+    <div class="ws4__grid">
+      <div>
+        <p class="nb-label">DIY workshop · Sat, Dec 12 · Whitby</p>
+        <h2 class="nb-h2">Make the lamp <span class="grad">you’ll keep forever.</span></h2>
+        <p class="ws4__lede">A hands-on afternoon at the McKinney Centre. Pick your globe, set your glass and take home your own glowing mosaic lamp. Bring a friend for $35.</p>
+        <div class="ws4__cd" data-countdown><span><b data-cd="d">00</b>d</span><span><b data-cd="h">00</b>h</span><span><b data-cd="m">00</b>m</span><span><b data-cd="s">00</b>s</span></div>
+      </div>
+      <a href="#" class="badge" aria-label="Book a workshop seat">
+        <svg viewBox="0 0 200 200" class="badge__ring" aria-hidden="true">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circ">BOOK A SEAT ✺ DEC 12 ✺ WHITBY ✺ LIMITED SEATS ✺ </textPath></text>
+        </svg>
+        <img src="assets/lamps/tl3-or.webp" alt="">
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="nb-foot">
+    <div class="nb-foot__marquee" aria-hidden="true"><div><span>Whispers of Istanbul</span><span class="o">Whispers of Istanbul</span><span>Whispers of Istanbul</span><span class="o">Whispers of Istanbul</span></div></div>
+    <div class="nb-foot__grid">
+      <form onsubmit="event.preventDefault(); this.innerHTML='<p class=&quot;grad&quot;>You’re on the list ✺</p>'">
+        <label for="v4-email">Get first look at new colours</label>
+        <div><input id="v4-email" type="email" placeholder="you@email.com" required><button class="nb-btn" type="submit">Join</button></div>
+      </form>
+      <p>137 Brock St S, Whitby, ON L1N 4J9<br>© <span data-year></span> Whispers of Istanbul</p>
+    </div>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/mosaic.js"></script>
+<script src="js/v4.js"></script>
+</body>
+</html>

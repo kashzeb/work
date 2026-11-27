@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Whispers of Istanbul — Homepage Concepts</title>
+  <meta name="description" content="Five homepage concepts for the Whispers of Istanbul Shopify revamp.">
+  <link rel="icon" href="https://whispersofistanbul.com/wp-content/uploads/2025/10/cropped-Untitled-design-17.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #071010; --card: #0f1b1a; --ink: #f4ead6; --muted: rgba(244,234,214,.62); --line: rgba(244,234,214,.12); --amber: #e48a2e; --gutter: clamp(16px, 4vw, 56px); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Hanken Grotesk', system-ui, sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 0 var(--gutter); }
+    header { padding: clamp(40px, 8vh, 90px) 0 clamp(30px, 5vh, 60px); display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: end; }
+    header img { height: 60px; margin-bottom: 1.6rem; }
+    .eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: var(--amber); margin: 0 0 .8rem; }
+    h1 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(2.6rem, 6vw, 5.4rem); line-height: .95; letter-spacing: -.02em; margin: 0; }
+    header p.lede { color: var(--muted); max-width: 520px; margin: 1.2rem 0 0; }
+    .meta { text-align: right; color: var(--muted); font-size: .85rem; }
+    .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; padding-bottom: 80px; }
+    .c { --g: #e48a2e; position: relative; grid-column: span 2; min-height: 380px; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; border-radius: 22px; overflow: hidden; border: 1px solid var(--line);
+         background: radial-gradient(70% 55% at 75% 30%, color-mix(in srgb, var(--g) 38%, transparent), transparent 70%), var(--card); transition: transform .5s cubic-bezier(.2,.7,.1,1), border-color .4s; }
+    .c:nth-child(1), .c:nth-child(2) { grid-column: span 3; }
+    .c:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--g) 60%, transparent); }
+    .c img { position: absolute; right: 18px; top: 18px; height: 58%; width: auto; filter: drop-shadow(0 0 30px var(--g)); transition: transform .6s cubic-bezier(.2,.7,.1,1); transform-origin: 50% 0; }
+    .c:hover img { transform: rotate(-3deg) scale(1.04); }
+    .c .v { font-family: 'Gloock', serif; font-size: 1rem; color: var(--g); }
+    .c h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(1.8rem, 2.6vw, 2.4rem); line-height: 1; margin: .3rem 0 .7rem; max-width: 70%; }
+    .c p { color: var(--muted); margin: 0 0 1rem; max-width: min(34ch, 64%); font-size: .95rem; }
+    .c:nth-child(n+3) img { height: 46%; }
+    .c ul { list-style: none; padding: 0; margin: 0 0 1.2rem; display: flex; flex-wrap: wrap; gap: 6px; }
+    .c li { font-size: .72rem; font-weight: 600; letter-spacing: .06em; padding: .35rem .7rem; border-radius: 999px; border: 1px solid var(--line); }
+    .c .go { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; display: inline-flex; gap: .5rem; align-items: center; }
+    .c .go::after { content: '→'; transition: transform .4s; }
+    .c:hover .go::after { transform: translateX(5px); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: .85rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    @media (max-width: 900px) { header { grid-template-columns: 1fr; } .meta { text-align: left; } .grid { grid-template-columns: 1fr; } .c, .c:nth-child(1), .c:nth-child(2) { grid-column: auto; min-height: 340px; } .c h2 { max-width: 60%; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <img src="https://whispersofistanbul.com/wp-content/uploads/2025/08/Logo-2-e1755254425562.png" alt="Whispers of Istanbul">
+        <p class="eyebrow">Shopify revamp · Homepage concepts</p>
+        <h1>Five ways to light up<br>Whispers of Istanbul</h1>
+        <p class="lede">Interactive homepage concepts for a handmade Turkish mosaic lamp and ceramics boutique in Whitby, Ontario. Built in HTML, CSS and JavaScript with three.js, GSAP and Lenis, ready to become Shopify sections.</p>
+      </div>
+      <div class="meta">Concept work by Kashif Khan<br>Best viewed on desktop · works on mobile</div>
+    </header>
+
+    <main class="grid">
+      <a class="c" href="v1.html" style="--g:#e48a2e">
+        <img src="assets/lamps/size-14-01.webp" alt="">
+        <span class="v">V1</span><h2>The Boutique after dark</h2>
+        <p>Real lamps in a 3D room. They switch on one by one, swing as you sweep past, and open a quick view when clicked.</p>
+        <ul><li>three.js room</li><li>Colour studio</li><li>Cart drawer</li></ul>
+        <span class="go">Open V1</span>
+      </a>
+      <a class="c" href="v2.html" style="--g:#37b3a6">
+        <img src="assets/lamps/blue-01.webp" alt="">
+        <span class="v">V2</span><h2>Kaleidoscope</h2>
+        <p>The shop’s own video becomes a live glass-mosaic kaleidoscope, then folds into an arch: “Step inside”.</p>
+        <ul><li>WebGL shader</li><li>Mood list</li><li>Torch reveal</li></ul>
+        <span class="go">Open V2</span>
+      </a>
+      <a class="c" href="v3.html" style="--g:#ffc23a">
+        <img src="assets/lamps/gold-tower-1.webp" alt="">
+        <span class="v">V3</span><h2>Gallery of Light</h2>
+        <p>A 3D turntable of real lamps, then a scroll that turns day into night and switches a lamp on.</p>
+        <ul><li>Turntable</li><li>Day → night</li><li>Video door</li></ul>
+        <span class="go">Open V3</span>
+      </a>
+      <a class="c" href="v4.html" style="--g:#ff4f7b">
+        <img src="assets/lamps/crescent-1.webp" alt="">
+        <span class="v">V4</span><h2>Night Bazaar</h2>
+        <p>Fly through a lantern festival of 250 real lamps, with shoppable stops along the way.</p>
+        <ul><li>Scroll flight</li><li>Card deck</li><li>Paint with light</li></ul>
+        <span class="go">Open V4</span>
+      </a>
+      <a class="c" href="v5.html" style="--g:#e9b04a">
+        <img src="assets/lamps/tl3-or.webp" alt="">
+        <span class="v">V5</span><h2>Shatter</h2>
+        <p>Glass shards orbit a real lamp and explode toward you. Includes a real size finder and a cursor-trail lookbook.</p>
+        <ul><li>3D shards</li><li>Size finder</li><li>Lookbook trail</li></ul>
+        <span class="go">Open V5</span>
+      </a>
+    </main>
+
+    <footer>
+      <span>Concept prototypes. Product images © Whispers of Istanbul.</span>
+      <a href="/">← Back to portfolio</a>
+    </footer>
+  </div>
+</body>
+</html>

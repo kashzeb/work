@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Whispers of Istanbul — Every Colour of Istanbul (V2)</title>
+  <meta name="description" content="Handmade Turkish mosaic lamps and ceramics. Concept V2 — Kaleidoscope.">
+  <link rel="icon" href="https://whispersofistanbul.com/wp-content/uploads/2025/10/cropped-Untitled-design-17.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/v2.css">
+  <script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+
+<!-- Floating capsule header (Shopify: header section) -->
+<header class="cap" id="cap">
+  <a href="#top" class="cap__logo" aria-label="Whispers of Istanbul — home">
+    <img src="https://whispersofistanbul.com/wp-content/uploads/2025/08/Logo-2-e1755254425562.png" alt="Whispers of Istanbul">
+  </a>
+  <nav class="cap__nav" aria-label="Primary">
+    <a href="#moods">Lighting</a>
+    <a href="#ceramics">Ceramics</a>
+    <a href="#workshop">Workshops</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="cap__cart" data-cart-btn aria-label="Cart">
+    <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+    <span data-cart-count>0</span>
+  </button>
+</header>
+
+<main>
+  <!-- ============ HERO: the boutique as a living kaleidoscope (Shopify: custom section, video from Files) ============ -->
+  <section class="kal" id="top">
+    <div class="kal__stage">
+      <div class="kal__window" data-kal-window>
+        <canvas id="kal-canvas" aria-hidden="true"></canvas>
+        <video id="kal-video" src="assets/video/store.mp4" poster="assets/video/store-poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="Inside the Whispers of Istanbul boutique"></video>
+      </div>
+
+      <div class="kal__intro" data-kal-intro>
+        <p class="kal__kicker">Handmade Turkish mosaic lamps · Whitby, Ontario</p>
+        <h1 class="kal__title" data-scatter>
+          <span class="row">Every colour</span>
+          <span class="row"><em>of Istanbul</em></span>
+        </h1>
+        <p class="kal__hint"><span>Move to turn the glass</span><span>Click to add mirrors</span><span>Scroll to step inside</span></p>
+      </div>
+
+      <div class="kal__side kal__side--l" data-kal-side>
+        <p class="kal__eyebrow">This is our shop</p>
+        <h2>Step <em>inside.</em></h2>
+        <p>Hundreds of lamps, hand-set tile by tile in Türkiye, hanging floor to ceiling in downtown Whitby. Every one you see is real.</p>
+      </div>
+      <div class="kal__side kal__side--r" data-kal-side>
+        <p class="kal__eyebrow">Our boutique</p>
+        <address>137 Brock St S<br>Whitby, ON</address>
+        <div class="kal__ctas">
+          <a href="#moods" class="pill pill--glow">Shop the lamps</a>
+          <a href="https://maps.app.goo.gl/1Y8eYmRXyTNjX2p2A" target="_blank" rel="noopener" class="pill pill--line">Directions ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MOODS: hover-reveal colour list (Shopify: collection list by colour tag) ============ -->
+  <section class="moods" id="moods">
+    <div class="moods__tint" data-tint></div>
+    <div class="wrap">
+      <div class="moods__head">
+        <p class="eyebrow">01 — Shop by mood</p>
+        <h2 class="display" data-split>What colour is <em>your evening?</em></h2>
+      </div>
+      <ul class="moods__list" data-moods>
+        <li data-mood="ruby"><span class="n">01</span><span class="w">Ruby</span><span class="d">Warm, dramatic, a little romantic</span><span class="p"></span></li>
+        <li data-mood="saffron"><span class="n">02</span><span class="w">Saffron</span><span class="d">Golden-hour light, all evening</span><span class="p"></span></li>
+        <li data-mood="turquoise"><span class="n">03</span><span class="w">Turquoise</span><span class="d">Cool water, Aegean summers</span><span class="p"></span></li>
+        <li data-mood="cobalt"><span class="n">04</span><span class="w">Cobalt</span><span class="d">Iznik blue, deep and calm</span><span class="p"></span></li>
+        <li data-mood="amber"><span class="n">05</span><span class="w">Amber</span><span class="d">Bazaar lanterns at dusk</span><span class="p"></span></li>
+        <li data-mood="pearl"><span class="n">06</span><span class="w">Pearl</span><span class="d">Soft, white, quietly festive</span><span class="p"></span></li>
+      </ul>
+    </div>
+    <img class="moods__lamp" data-mood-lamp alt="" aria-hidden="true">
+  </section>
+
+  <!-- ============ LAMP WALL: draggable rail (Shopify: featured collection) ============ -->
+  <section class="wall" id="lamps">
+    <div class="wrap wall__head">
+      <div>
+        <p class="eyebrow">02 — The lamp wall</p>
+        <h2 class="display" data-split>Ten favourites, <em>straight from the shop.</em></h2>
+      </div>
+      <div class="wall__ctrl">
+        <span class="wall__drag">Drag</span>
+        <div class="wall__bar"><span data-wall-bar></span></div>
+      </div>
+    </div>
+    <div class="wall__rail" data-rail>
+      <div class="wall__track" data-track></div>
+    </div>
+  </section>
+
+  <!-- ============ TORCH: spotlight reveal on a hand-painted plate (Shopify: image-with-text) ============ -->
+  <section class="torch" id="ceramics" data-torch>
+    <div class="torch__art">
+      <img class="torch__base" src="https://whispersofistanbul.com/wp-content/uploads/2022/07/0L1A1303JPEG-clear-scaled.jpg" alt="Hand-painted square Iznik-style ceramic plate">
+      <img class="torch__lit" src="https://whispersofistanbul.com/wp-content/uploads/2022/07/0L1A1303JPEG-clear-scaled.jpg" alt="" aria-hidden="true">
+    </div>
+    <div class="torch__copy">
+      <p class="eyebrow">03 — Ceramics</p>
+      <h2 class="display" data-split>Painted by hand. <em>Lit by you.</em></h2>
+      <p>Move your light across the plate. Every tulip, carnation and pomegranate is painted by hand, so the closer you look, the more you find.</p>
+      <a href="#" class="pill pill--glow">Shop ceramics</a>
+    </div>
+  </section>
+
+  <!-- ============ WORKSHOP: velocity marquee + countdown (Shopify: custom section) ============ -->
+  <section class="ws" id="workshop">
+    <div class="ws__marquee" aria-hidden="true">
+      <div class="ws__track" data-vel-track>
+        <span>Make your own mosaic lamp</span><i>✦</i><span>Sat, Dec 12</span><i>✦</i><span>Whitby</span><i>✦</i>
+        <span>Make your own mosaic lamp</span><i>✦</i><span>Sat, Dec 12</span><i>✦</i><span>Whitby</span><i>✦</i>
+      </div>
+    </div>
+    <div class="wrap ws__grid">
+      <figure class="ws__img"><img src="https://whispersofistanbul.com/wp-content/uploads/2026/02/3-4.png" alt="Setting glass tiles on a globe at a workshop" loading="lazy"></figure>
+      <div>
+        <p class="eyebrow">04 — DIY workshop</p>
+        <h2 class="display" data-split>You asked how they’re made. <em>Come make one.</em></h2>
+        <p class="ws__lede">Two and a half hours, a table of glass tiles and a globe of your own. You leave with a lamp you made yourself. Sessions 11:00–1:30 and 2:30–5:00 at the McKinney Centre, Whitby.</p>
+        <div class="ws__cd" data-countdown>
+          <div><b data-cd="d">00</b><span>days</span></div><div><b data-cd="h">00</b><span>hours</span></div><div><b data-cd="m">00</b><span>min</span></div><div><b data-cd="s">00</b><span>sec</span></div>
+        </div>
+        <a href="#" class="pill pill--glow">Reserve a seat</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT + FOOTER ============ -->
+  <footer class="foot" id="visit">
+    <div class="wrap foot__grid">
+      <div>
+        <h2 class="display foot__big" data-split>Come see them <em>lit.</em></h2>
+        <address>137 Brock St S, Whitby, ON L1N 4J9</address>
+      </div>
+      <form class="foot__form" onsubmit="event.preventDefault(); this.innerHTML='<p>Thank you — see you in the bazaar.</p>'">
+        <label for="v2-email">Letters from the bazaar</label>
+        <div><input id="v2-email" type="email" placeholder="Your email" required><button class="pill pill--glow" type="submit">Join</button></div>
+      </form>
+    </div>
+    <div class="wrap foot__base"><span>© <span data-year></span> Whispers of Istanbul</span><span>Dream. Design. Decorate.</span></div>
+  </footer>
+</main>
+
+<div class="cursor2" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/v2.js"></script>
+</body>
+</html>

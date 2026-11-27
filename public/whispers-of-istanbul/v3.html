@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Whispers of Istanbul — A Gallery of Light (V3)</title>
+  <meta name="description" content="Handmade Turkish mosaic lamps and ceramics. Concept V3 — Gallery of Light.">
+  <link rel="icon" href="https://whispersofistanbul.com/wp-content/uploads/2025/10/cropped-Untitled-design-17.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Instrument+Serif:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/v3.css">
+  <script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+
+<!-- Minimal gallery header (Shopify: header section) -->
+<header class="bar" id="bar">
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="#dusk">Lighting</a><a href="#rooms">Ceramics</a><a href="#rooms">Workshops</a>
+  </nav>
+  <a href="#top" class="bar__logo" aria-label="Whispers of Istanbul — home">
+    <img src="https://whispersofistanbul.com/wp-content/uploads/2025/08/Logo-2-e1755254425562.png" alt="Whispers of Istanbul">
+  </a>
+  <div class="bar__right">
+    <a href="#visit">Visit</a>
+    <button data-cart-btn>Cart (<span data-cart-count>0</span>)</button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO: 3D turntable of real lamps (Shopify: custom section with product list) ============ -->
+  <section class="tt" id="top">
+    <h1 class="tt__title" aria-label="Whispers of Istanbul">
+      <span class="tt__sub" data-rise>Handmade lamps <em>from</em> Istanbul</span>
+      <span class="tt__line" data-rise>Whispers</span>
+    </h1>
+    <canvas id="tt-canvas" aria-label="Turntable of mosaic lamps — drag to turn"></canvas>
+    <div class="tt__pool" data-pool></div>
+
+    <div class="tt__info" data-info>
+      <p class="tt__count"><span data-idx>01</span> / <span data-total>08</span></p>
+      <h2 class="tt__name" data-name>Tower Lamp, Gold</h2>
+      <p class="tt__meta"><span data-variant>10″ globe</span> · <b data-price>$114.99</b></p>
+      <div class="tt__actions">
+        <button class="tt__arrow" data-prev aria-label="Previous lamp">←</button>
+        <button class="btn" data-add>Add to cart</button>
+        <button class="tt__arrow" data-next aria-label="Next lamp">→</button>
+      </div>
+    </div>
+    <p class="tt__lede">Handmade Turkish mosaic lamps, chosen piece by piece for our boutique in Whitby, Ontario. <span>Drag the turntable.</span></p>
+  </section>
+
+  <!-- ============ DUSK: scroll turns day into night and the lamp switches on ============ -->
+  <section class="dusk" id="dusk" data-dusk>
+    <div class="dusk__stage">
+      <div class="dusk__sky" data-sky></div>
+      <div class="dusk__clock"><span data-clock>10:00</span><i data-sun></i></div>
+      <div class="dusk__glow" data-glow></div>
+      <img class="dusk__lamp" data-lamp src="assets/lamps/gold-tower-1.webp" alt="Gold tower mosaic lamp">
+      <div class="dusk__lines">
+        <p class="dusk__line is-on" data-line><em>By day,</em> it’s a sculpture.</p>
+        <p class="dusk__line" data-line><em>At dusk,</em> it starts to glow.</p>
+        <p class="dusk__line" data-line><em>By night,</em> it’s the whole room.</p>
+      </div>
+      <a href="#" class="btn btn--light dusk__cta" data-dusk-cta>Shop table lamps</a>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO ARCH: the shop opens up as you scroll ============ -->
+  <section class="door" id="visit" data-door>
+    <div class="door__stage">
+      <span class="door__word door__word--l" data-door-l>Step</span>
+      <div class="door__arch" data-door-arch>
+        <video src="assets/video/store.mp4" poster="assets/video/store-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Inside the Whispers of Istanbul boutique"></video>
+      </div>
+      <span class="door__word door__word--r" data-door-r><em>inside</em></span>
+      <div class="door__info" data-door-info>
+        <p>137 Brock St S<br>Whitby, Ontario</p>
+        <a class="btn" href="https://maps.app.goo.gl/1Y8eYmRXyTNjX2p2A" target="_blank" rel="noopener">Get directions ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROOMS: bento grid with 3D tilt (Shopify: collection list / multicolumn) ============ -->
+  <section class="rooms" id="rooms">
+    <div class="wrap">
+      <div class="rooms__head">
+        <p class="label">The collection</p>
+        <h2 class="h2" data-rise>Something for <em>every room</em></h2>
+      </div>
+      <div class="bento">
+        <a href="#" class="tile tile--xl" data-tilt>
+          <img src="https://whispersofistanbul.com/wp-content/uploads/2022/07/7-webtop-02.jpg" alt="Seven globe mosaic chandelier" loading="lazy">
+          <span class="tile__txt"><small>From $199.99</small>Chandeliers</span>
+        </a>
+        <a href="#" class="tile" data-tilt>
+          <img src="https://whispersofistanbul.com/wp-content/uploads/2026/03/half-moon-2.jpeg" alt="Half moon table lamp" loading="lazy">
+          <span class="tile__txt"><small>From $99.99</small>Table lamps</span>
+        </a>
+        <a href="#" class="tile" data-tilt>
+          <img src="https://whispersofistanbul.com/wp-content/uploads/2022/07/0L1A1303JPEG-clear-scaled-600x782.jpg" alt="Hand-painted ceramic plate" loading="lazy">
+          <span class="tile__txt"><small>Hand-painted</small>Ceramics</span>
+        </a>
+        <a href="#" class="tile tile--wide" data-tilt>
+          <img src="https://whispersofistanbul.com/wp-content/uploads/2026/02/2-2.png" alt="Workshop table with glass tiles" loading="lazy">
+          <span class="tile__txt"><small>Sat, Dec 12 · Whitby</small>Make your own lamp</span>
+        </a>
+        <a href="#" class="tile tile--colour" data-tilt>
+          <span class="tile__orb"></span>
+          <span class="tile__txt"><small>Any lamp, any palette</small>Custom colours</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS: one voice at a time ============ -->
+  <section class="voices">
+    <p class="label">Google reviews ★★★★★</p>
+    <blockquote class="voices__q" data-quote></blockquote>
+    <p class="voices__who" data-who></p>
+    <div class="voices__dots" data-dots></div>
+  </section>
+
+  <!-- ============ FOOTER: giant wordmark ============ -->
+  <footer class="end">
+    <div class="wrap end__grid">
+      <form class="end__form" onsubmit="event.preventDefault(); this.innerHTML='<p>Thank you — the next letter is yours.</p>'">
+        <label for="v3-email">Letters from the bazaar</label>
+        <div><input id="v3-email" type="email" placeholder="Email address" required><button class="btn btn--light" type="submit">Subscribe</button></div>
+      </form>
+      <div class="end__cols">
+        <div><b>Shop</b><a href="#">Chandeliers</a><a href="#">Table lamps</a><a href="#">Ceramics</a><a href="#">Agate</a></div>
+        <div><b>Visit</b><p>137 Brock St S<br>Whitby, ON L1N 4J9</p></div>
+      </div>
+    </div>
+    <p class="end__mark" aria-hidden="true" data-mark>Whispers</p>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/v3.js"></script>
+</body>
+</html>
